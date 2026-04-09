@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PawCare — Contact & Appointments</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+  <a href="tel:+8801700000000" class="emergency-fab"><span class="fab-icon">🚨</span><span class="fab-text">Emergency<br/>Call Now</span></a>
+  <a href="https://wa.me/8801700000000" class="whatsapp-fab" target="_blank"><span class="fab-icon">💬</span></a>
+  <div class="topbar"><div class="topbar-inner"><span>📍 House 12, Road 4, Dhanmondi, Dhaka</span><span>📞 +880 1700-000000</span><span>🕐 Sat–Thu: 9AM – 9PM · Emergency: 24/7</span></div></div>
+  <nav class="navbar scrolled" id="navbar">
+    <a href="index.html" class="nav-logo"><span class="logo-icon">🐾</span><span>Paw<span class="logo-accent">Care</span></span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="services.html" class="nav-link">Services</a></li>
+      <li><a href="doctors.html" class="nav-link">Our Doctors</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="contact.html" class="nav-link active">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="tel:+8801700000000" class="btn-emergency">🚨 Emergency</a>
+      <a href="https://wa.me/8801700000000" class="btn-primary" target="_blank">Book Appointment</a>
+    </div>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </nav>
+
+  <section class="page-hero">
+    <div class="ph-content">
+      <div class="section-tag">Get In Touch</div>
+      <h1 class="page-title">Contact <em>Us</em></h1>
+      <p class="page-desc">Book an appointment, ask a question, or reach our emergency team — we're always here.</p>
+    </div>
+  </section>
+
+  <!-- EMERGENCY CALLOUT -->
+  <section class="emergency-banner">
+    <div class="eb-inner">
+      <div class="eb-left"><span class="eb-pulse">🚨</span><div><strong>Pet Emergency? Call Immediately.</strong><p>Don't wait — our emergency team answers 24 hours a day.</p></div></div>
+      <a href="tel:+8801700000000" class="eb-btn">Call Now: +880 1700-000000</a>
+    </div>
+  </section>
+
+  <!-- CONTACT GRID -->
+  <section class="section contact-page">
+    <div class="contact-grid">
+
+      <!-- LEFT: Info -->
+      <div class="contact-info-col reveal-left">
+        <div class="section-tag">Reach Us</div>
+        <h2 class="section-title">We're Here<br/>For <em>You.</em></h2>
+        <p>Whether it's a routine checkup, a vaccination question, or a midnight emergency — we're always available. Choose your preferred way to reach us:</p>
+
+        <div class="contact-methods">
+          <div class="cm-item cm-whatsapp">
+            <div class="cm-icon">💬</div>
+            <div>
+              <strong>WhatsApp Appointment</strong>
+              <p>The fastest way to book. Message us and get confirmed in minutes.</p>
+              <a href="https://wa.me/8801700000000?text=I%20want%20to%20book%20an%20appointment" class="btn-primary" target="_blank" style="margin-top:12px;display:inline-block;">Open WhatsApp →</a>
+            </div>
+          </div>
+          <div class="cm-item">
+            <div class="cm-icon">📞</div>
+            <div>
+              <strong>Call Us</strong>
+              <p>Sat–Thu: 9AM – 9PM<br/>Emergency: Available 24/7</p>
+              <a href="tel:+8801700000000" class="cm-link">+880 1700-000000</a>
+            </div>
+          </div>
+          <div class="cm-item">
+            <div class="cm-icon">📧</div>
+            <div>
+              <strong>Email Us</strong>
+              <p>For non-urgent inquiries and general questions.</p>
+              <a href="mailto:info@pawcaredhaka.com" class="cm-link">info@pawcaredhaka.com</a>
+            </div>
+          </div>
+          <div class="cm-item">
+            <div class="cm-icon">📍</div>
+            <div>
+              <strong>Visit Us</strong>
+              <p>House 12, Road 4, Dhanmondi<br/>Dhaka 1205, Bangladesh</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hours Table -->
+        <div class="hours-table">
+          <h4>Opening Hours</h4>
+          <div class="ht-row"><span>Saturday – Thursday</span><span>9:00 AM – 9:00 PM</span></div>
+          <div class="ht-row"><span>Friday</span><span>2:00 PM – 9:00 PM</span></div>
+          <div class="ht-row emergency-row"><span>🚨 Emergency</span><span>24 Hours / 7 Days</span></div>
+        </div>
+      </div>
+
+      <!-- RIGHT: Form -->
+      <div class="contact-form-col reveal-right">
+        <div class="contact-form-card">
+          <h3>Book an Appointment</h3>
+          <p>Fill out the form and we'll confirm your appointment via WhatsApp within 30 minutes.</p>
+          <form class="appt-form" id="apptForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label>Your Name *</label>
+                <input type="text" placeholder="Your full name" required/>
+              </div>
+              <div class="form-group">
+                <label>Phone / WhatsApp *</label>
+                <input type="tel" placeholder="+880 1XXX-XXXXXX" required/>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Pet's Name</label>
+                <input type="text" placeholder="What's your pet's name?"/>
+              </div>
+              <div class="form-group">
+                <label>Pet Type</label>
+                <select>
+                  <option value="" disabled selected>Select pet type</option>
+                  <option>Dog</option>
+                  <option>Cat</option>
+                  <option>Rabbit</option>
+                  <option>Bird</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Service Needed *</label>
+              <select required>
+                <option value="" disabled selected>Select a service</option>
+                <option>General Checkup</option>
+                <option>Vaccination</option>
+                <option>Surgery Consultation</option>
+                <option>Lab / Diagnostics</option>
+                <option>X-Ray / Imaging</option>
+                <option>Dental Care</option>
+                <option>Grooming</option>
+                <option>Emergency</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Preferred Date & Time</label>
+              <input type="text" placeholder="e.g. Sunday 3PM, or any time this week"/>
+            </div>
+            <div class="form-group">
+              <label>Describe the Issue</label>
+              <textarea rows="4" placeholder="What symptoms is your pet showing? Any other details that will help the doctor prepare..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary full-w" id="submitBtn">
+              💬 Confirm via WhatsApp
+            </button>
+            <p class="form-note">We'll send a WhatsApp confirmation within 30 minutes of receiving your request.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP PLACEHOLDER -->
+  <section class="map-section">
+    <div class="map-placeholder">
+      <div class="map-overlay">
+        <span>📍</span>
+        <strong>House 12, Road 4, Dhanmondi, Dhaka 1205</strong>
+        <a href="https://maps.google.com" target="_blank" class="btn-primary" style="margin-top:16px;display:inline-block;">Open in Google Maps →</a>
+      </div>
+      [ Google Map Embed Here ]
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand"><div class="footer-logo"><span>🐾</span> Paw<span class="logo-accent">Care</span></div><p>Compassionate veterinary care for your beloved pets — serving Dhaka since 2013.</p><div class="footer-emergency"><span>🚨 Emergency Line:</span><a href="tel:+8801700000000">+880 1700-000000</a></div></div>
+      <div class="footer-col"><h4>Quick Links</h4><a href="index.html">Home</a><a href="services.html">Services</a><a href="doctors.html">Our Doctors</a><a href="about.html">About Us</a><a href="contact.html">Contact</a></div>
+      <div class="footer-col"><h4>Services</h4><a href="services.html">Vaccination</a><a href="services.html">Surgery</a><a href="services.html">X-Ray & Imaging</a><a href="services.html">Lab & Diagnostics</a><a href="services.html">Dental Care</a></div>
+      <div class="footer-col"><h4>Visit Us</h4><p>House 12, Road 4<br/>Dhanmondi, Dhaka 1205</p><p style="margin-top:12px;"><strong>Hours:</strong><br/>Sat–Thu: 9AM – 9PM<br/>Friday: 2PM – 9PM<br/>Emergency: 24/7</p></div>
+    </div>
+    <div class="footer-bottom"><span>© 2025 PawCare Animal Hospital. All rights reserved.</span><span>Made with ❤️ for pets everywhere</span></div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="main.js"></script>
+  <script>
+    document.getElementById('apptForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = this.querySelector('input[type="text"]').value;
+      const phone = this.querySelector('input[type="tel"]').value;
+      const service = this.querySelectorAll('select')[1].value;
+      const msg = `Hi PawCare! I'd like to book an appointment.%0AName: ${name}%0APhone: ${phone}%0AService: ${service}`;
+      window.open(`https://wa.me/8801700000000?text=${msg}`, '_blank');
+      const btn = document.getElementById('submitBtn');
+      btn.textContent = '✓ Redirecting to WhatsApp...';
+      btn.style.background = '#25d366';
+    });
+  </script>
+</body>
+</html>
